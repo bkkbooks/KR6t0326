@@ -1,0 +1,94 @@
+canonical_identifier: bkk:krp/KR6t0326/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0326/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0326_001-T.yaml, hash: 'sha256:d1389dddc0ff25bec106ae497d34cab6689e2264edc926539a6eeb0c1506eb50'}
+  - {seq: 2, filename: KR6t0326_002-T.yaml, hash: 'sha256:9314e5812a114e3c0bbf0ab37ad414e9cf18c445607cad02da0b6cce4f5f16d7'}
+  - {seq: 3, filename: KR6t0326_003-T.yaml, hash: 'sha256:1b3db6b388e79061771e74f8fcc2f708ddd2eb128372aaa90e3c115ed3355464'}
+  - {seq: 4, filename: KR6t0326_004-T.yaml, hash: 'sha256:6f0c0450ccae9951f1c4efca7593150dbff4d8246d66d61287916fe27eb14eb0'}
+  - {seq: 5, filename: KR6t0326_005-T.yaml, hash: 'sha256:76f32afeec2c58c7c7005801cd04d370127cbe66a454a856ca9f48a3546a2cfa'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0326_001-T.markers.yaml, hash: 'sha256:cba7d074b851a8ccab233afef503f45a3efd48a02a3c14bf146944f2a20bdc8f'}
+  - {seq: 2, role: markers, filename: assets/KR6t0326_002-T.markers.yaml, hash: 'sha256:53205bc45e65d525ea96485661f03eb04fdda419125a14421971945861fb6d52'}
+  - {seq: 3, role: markers, filename: assets/KR6t0326_003-T.markers.yaml, hash: 'sha256:b61a7a8f74efe41c3995dc2f83deb76fa04f2dfdff7e76e9fdb3362138b57e64'}
+  - {seq: 4, role: markers, filename: assets/KR6t0326_004-T.markers.yaml, hash: 'sha256:429310c37e597c128fbc113962f3dfb034ee5b588c07b95a199741642b03a184'}
+  - {seq: 5, role: markers, filename: assets/KR6t0326_005-T.markers.yaml, hash: 'sha256:d5667c5cc3c55018d533ffed5077142e3e0f9dac94e85b48dbacb2c717b41ac2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9161
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11246
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10548
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9520
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11427
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6t0326_T_005-0361a18.h.5
+    span:
+    - body
+    - 0
+    - 11427
+  label: 選擇密要決卷第五
+  type: section
+  level: 2
+metadata:
+  title: jue
+  identifiers:
+    krp: KR6t0326
+    canon: T
+    vol: '83'
+    'no': '2620'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0326.xml
+  edition:
+    short: T
+hash: sha256:69e5cb6ec36f9e997995d136fecc58f24e14bf3d5f0c195b65864f7cd730749b
